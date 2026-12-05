@@ -1,0 +1,14 @@
+{
+  "name": "lehung-claude-learning",
+  "description": "Kit Claude Code đúc kết từ lộ trình học AI-Native SDLC",
+  "owner": {
+    "name": "lehung-1413"
+  },
+  "plugins": [
+    {
+      "name": "ai-sdlc-kit",
+      "source": "./kit",
+      "description": "Skills, agents, hooks và templates (CLAUDE.md, intent.md, spec.md) cho AI-Native SDLC"
+    }
+  ]
+}

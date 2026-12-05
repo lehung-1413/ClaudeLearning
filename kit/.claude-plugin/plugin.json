@@ -1,0 +1,10 @@
+{
+  "name": "ai-sdlc-kit",
+  "version": "0.1.0",
+  "description": "Skills, agents, hooks và templates cho AI-Native SDLC",
+  "author": {
+    "name": "lehung-1413"
+  },
+  "repository": "https://github.com/lehung-1413/ClaudeLearning",
+  "license": "MIT"
+}
