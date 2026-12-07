@@ -27,7 +27,7 @@ Claude Code cũ hơn 2.1.275: `/plugin marketplace add lehung-1413/ClaudeLearnin
 
 | # | Chặng | Khoá | Nguồn | Trạng thái |
 |---|---|---|---|---|
-| 01 | 1. Nền tảng Agentic | Claude Code 101 | [Claude Academy](https://academy.claude.com) | ⬜ |
+| 01 | 1. Nền tảng Agentic | Claude Code 101 | [Claude Academy](https://anthropic.skilljar.com/claude-code-101) | 🟨 |
 | 02 | 1. Nền tảng Agentic | Claude Code: A Highly Agentic Coding Assistant | [DeepLearning.AI](https://www.deeplearning.ai/short-courses/claude-code-a-highly-agentic-coding-assistant/) | ⬜ |
 | 03 | 2. Skills & Multi-Agent | Introduction to Agent Skills | [Claude Academy](https://academy.claude.com) | ⬜ |
 | 04 | 2. Skills & Multi-Agent | Agent Skills with Anthropic | [DeepLearning.AI](https://www.deeplearning.ai/short-courses/agent-skills-with-anthropic/) | ⬜ |
